@@ -1,0 +1,9 @@
+# versions tested on 1 January 2027 with Python 3.13 in a new virtual environment
+numpy==2.5.3
+pandas==3.0.5
+statsmodels==0.15.0
+matplotlib==3.11.2
+# only for the optional code/00_inputs.py, which reads .xls files
+xlrd==2.0.2
+# only for the optional "s3" route of code/00_temperature_download.py:
+#   pip install omfiles==1.2.0 s3fs==2026.9.0

@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this code or these data, please cite the article and this repository."
+title: "Zero-rated electricity imports and the carbon intensity of Thailand's power supply (analysis code and data)"
+version: 1.0.0
+date-released: 2027-01-01
+license: MIT
+authors:
+  - family-names: "Saengsuwan"
+    given-names: "Thanapon"
+    affiliation: "Chiang Rai Rajabhat University"
+    orcid: "https://orcid.org/0000-0003-1283-5454"
+preferred-citation:
+  type: unpublished
+  title: "Carbon outside the meter: zero-rated electricity imports and the apparent decarbonisation of Thailand's power supply"
+  authors:
+    - family-names: "Saengsuwan"
+      given-names: "Thanapon"
+      affiliation: "Chiang Rai Rajabhat University"
+      orcid: "https://orcid.org/0000-0003-1283-5454"
+  notes: "Prepared for submission to the Journal of Cleaner Production"
